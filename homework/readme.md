@@ -37,3 +37,7 @@
 [BFSandDFS](/homework/BFSandDFS.pde)
 <img width="1852" height="751" alt="image" src="https://github.com/user-attachments/assets/07806a91-e2cd-4bd5-94af-f30af76dd52b" />
 
+[KruskalMst] (/homework/KruskalMST.pde)
+<img width="1486" height="992" alt="화면 녹화 중 2026-12-03 094557" src="https://github.com/user-attachments/assets/af33e249-5346-49a3-ab06-e541ee3ce333" />
+
+
